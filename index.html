@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="박동휘의 포트폴리오 웹사이트입니다. 프론트엔드 개발자로 활동하고 있습니다.">
+    <title>박동휘 - 프론트엔드 개발자 포트폴리오</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="script.js" defer></script>
+    <link rel="icon" type="image/svg+xml" href="profile.svg">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">Donghwi Park</div>
+            <ul class="nav-links">
+                <li><a href="#about">소개</a></li>
+                <li><a href="#projects">프로젝트</a></li>
+                <li><a href="#skills">기술 스택</a></li>
+                <li><a href="#contact">연락처</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="typing-text">안녕하세요, <span class="highlight">박동휘</span>입니다</h1>
+            <p class="subtitle">문제 해결을 즐기는 프론트엔드 개발자</p>
+            <p class="hero-description">새로운 기술을 배우고 도전하는 것을 즐기며, 사용자 중심의 웹 애플리케이션을 개발합니다.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+                <a href="#contact" class="btn btn-outline">연락하기</a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/DongH1130" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:dbag6008@gmail.com" class="social-link" aria-label="이메일">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+        <main>
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="profile-container">
+                    <img src="profile.svg" alt="프로필 이미지" class="profile-image">
+                </div>
+                <div class="about-text">
+                    <p>안녕하세요! 사용자 중심의 웹 애플리케이션을 개발하는 것을 좋아하는 프론트엔드 개발자 박동휘입니다. 복잡한 문제를 단순하게 풀어내는 것을 즐기며, 항상 최신 기술 트렌드를 주시하고 배우는 것을 두려워하지 않습니다.</p>
+                    <p>팀 프로젝트에서 원활한 소통과 협업을 중요시하며, 사용자 경험을 고려한 직관적인 인터페이스를 구현하는 데 관심이 많습니다.</p>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>교육</h4>
+                                <p>재능대학교 소프트웨어학과 (재학 중, 2학년)</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-code"></i>
+                            <div>
+                                <h4>주요 기술</h4>
+                                <p>HTML5, CSS3, JavaScript, React, Python, Node.js</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">주요 프로젝트를 소개합니다</p>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1: Emotion Sanctuary -->
+                <article class="project-card">
+                    <div class="project-card-inner">
+                        <div class="project-header">
+                            
+                            <h3 class="project-title">오늘의 너에게</h3>
+                            <p class="project-tagline">AI 기반 감정 분석 일기 서비스</p>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-description">사용자의 일기 내용을 AI가 분석하여 감정 상태를 파악하고, 시각화하여 보여주는 서비스입니다. 감정 패턴 분석을 통해 사용자 맞춤형 콘텐츠를 추천합니다.</p>
+                            
+                            <div class="project-features">
+                                <div class="feature">
+                                    <i class="fas fa-brain"></i>
+                                    <span>AI 감정 분석</span>
+                                </div>
+                                <div class="feature">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>감정 추이 시각화</span>
+                                </div>
+                            </div>                        
+                        <div class="project-details">
+                            <div class="detail-section">
+
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h4>주요 기능</h4>
+                                <ul>
+                                    <li><strong>감정 일기 작성</strong> - 마크다운 지원, 태그 기능, 감정 선택</li>
+                                    <li><strong>AI 감정 분석</strong> - OpenAI API를 활용한 감정 스코어링</li>
+                                    <li><strong>대시보드</strong> - 주간/월간 감정 추이 차트, 태그 클라우드</li>
+                                    <li><strong>맞춤 추천</strong> - 기분에 따른 음악, 명언, 활동 추천</li>
+                                    <li><strong>보안</strong> - JWT 기반 인증, 데이터 암호화</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h4>기술 스택</h4>
+                                <div class="tech-stack">
+                                    <div class="tech-category">
+                                        <ul>
+                                            <li>React</li>
+                                            <li>Node.js</li>
+                                            <li>Firebase</li>
+                                            <li>Bootstrap</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-section project-link">
+                                <a href="https://todaytoyou.pages.dev/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                    프로젝트 바로가기
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+              
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Project 2: FitMate -->
+                <article class="project-card">
+                    <div class="project-card-inner">
+                        <div class="project-header">
+                            <div class="project-meta">
+                                <span class="project-category">Fitness · Web App</span>
+                                <span class="project-date">2024.03 - 2024.08</span>
+                            </div>
+                            <h3 class="project-title">FitMate</h3>
+                            <p class="project-tagline">맞춤형 운동 루틴 추천 서비스</p>
+                        </div>
+                        <div class="project-content">
+
+                            
+                            <div class="project-features">
+                                <div class="feature">
+                                    <i class="fas fa-dumbbell"></i>
+                                    <span>운동 루틴 추천</span>
+                                </div>
+                                <div class="feature">
+                                    <i class="fas fa-running"></i>
+                                    <span>맞춤형 운동 루틴</span>
+                                </div>
+                                <div class="feature">
+                                    <i class="fas fa-chart-bar"></i>
+                                    <span>진행 상황 추적</span>
+                                </div>
+                            </div>
+                            
+                            <div class="tech-stack">
+                                <span>React</span>
+                                <span>Redux</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+                            
+                            <div class="project-details">
+                                <div class="detail-section">
+                                    <h4>주요 기능</h4>
+                                    <ul>
+                                        <li>사용자 프로필 기반 운동 추천</li>
+                                        <li>주간 운동 계획 수립</li>
+                                        <li>운동 일지 및 진행 상황 추적</li>
+                                        <li>운동 동영상 튜토리얼 제공</li>
+                                        <li>성과 분석 및 시각화</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="detail-section">
+                                    <h4>기술 스택</h4>
+                                    <div class="tech-stack">
+                                        
+                                        <div class="tech-category">
+                                            <h5>백엔드</h5>
+                                            <ul>
+                                                <li>Node.js</li>
+                                                <li>MongoDB</li>
+                                                <li>Firebase</li>
+                                            </ul>
+                                        </div>
+                                        <div class="tech-category">
+                                            <h5>프론트엔드</h5>
+                                            <ul>
+                                                <li>HTML</li>
+                                                <li>javascript</li>
+                                            
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                
+                            </div>
+                            </div>
+                            
+                            
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Project 3: Coming Soon -->
+                <article class="project-card coming-soon">
+                    <div class="coming-soon-content">
+                        <div class="coming-soon-icon">
+                            <i class="fas fa-code-branch"></i>
+                        </div>
+                        <h3>새로운 프로젝트 준비 중</h3>
+                        <p>더 나은 서비스를 위해 열심히 준비하고 있습니다</p>
+                        <div class="coming-soon-tag">Coming Soon</div>
+                    </div>
+                </article>
+            </div>
+        
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title">Skills & Tools</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>SQLite</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Design & Collaboration</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fab fa-figma"></i>
+                            <span>Figma</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-robot"></i>
+                            <span>AI 활용</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">궁금한 점이 있으시면 언제든지 연락주세요!</p>
+            </div>
+            
+            <div class="contact-container">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>이메일</h3>
+                            <a href="mailto:dbag6008@gmail.com">dbag6008@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/dbag6008" target="_blank" rel="noopener noreferrer">github.com/dbag6008</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>위치</h3>
+                            <p>서울, 대한민국</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h3>소셜 미디어</h3>
+                        <div class="social-links">
+                            <a href="https://github.com/dbag6008" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://twitter.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://blog.yourwebsite.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Blog">
+                                <i class="fas fa-blog"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">이름 <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="이름을 입력해주세요" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">이메일 <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="이메일을 입력해주세요" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">제목 <span class="required">*</span></label>
+                        <input type="text" id="subject" name="subject" placeholder="제목을 입력해주세요" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">메시지 <span class="required">*</span></label>
+                        <textarea id="message" name="message" rows="6" placeholder="메시지를 입력해주세요" required></textarea>
+                    </div>
+                    
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> 메시지 보내기
+                        </button>
+                        <p class="form-note">* 필수 입력 사항입니다</p>
+                    </div>
+                    
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <h3>Donghwi Park</h3>
+                    <p>문제 해결을 즐기는 프론트엔드 개발자</p>
+                </div>
+                <p class="footer-description">
+                    사용자 경험을 중시하는 프론트엔드 개발자로, 
+                    깔끔하고 효율적인 코드를 작성하기 위해 노력합니다.
+                </p>
+                <div class="footer-social">
+                    <a href="https://github.com/dbag6008" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:dbag6008@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4 class="footer-title">빠른 링크</h4>
+                <ul>
+                    <li><a href="#about"><i class="fas fa-chevron-right"></i> 소개</a></li>
+                    <li><a href="#projects"><i class="fas fa-chevron-right"></i> 프로젝트</a></li>
+                    <li><a href="#skills"><i class="fas fa-chevron-right"></i> 기술 스택</a></li>
+                    <li><a href="#contact"><i class="fas fa-chevron-right"></i> 연락처</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4 class="footer-title">기술 스택</h4>
+                <ul>
+                    <li><a href="#"><i class="fas fa-code"></i> Frontend</a></li>
+                    <li><a href="#"><i class="fas fa-server"></i> Backend</a></li>
+                    <li><a href="#"><i class="fas fa-tools"></i> Tools</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h4 class="footer-title">뉴스레터 구독</h4>
+                <p>새로운 프로젝트와 블로그 포스트를 이메일로 받아보세요.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="이메일 주소" required>
+                    <button type="submit" class="btn btn-primary">구독하기</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 박동휘. All rights reserved.</p>
+            <p>Built with <i class="fas fa-heart"></i> and <i class="fas fa-code"></i></p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scroll Reveal Animation -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+    
+    <!-- Google Analytics (Optional) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=YOUR-GA-ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'YOUR-GA-ID');
+    </script>
+</body>
+</html>
